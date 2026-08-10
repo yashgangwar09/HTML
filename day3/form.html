@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form action="" method="post">
+        <div>                   <!--for ,id aur value ki jo value hai wo  same honi chahiya-->
+            <label for="user">Username</label>
+            <input type="text" id="user" name="user" value="user">
+        </div>
+        <div>
+            <label for="email">Email</label>
+            <input type="email" id = "email" placeholder="yashpatel@gmail.com" autofocus>
+        </div>
+        <div>
+            <label for="pass">Password</label>
+            <input type="password" id="pass">
+        </div>
+        <div>
+            <label for="num">Phone</label>
+            <input type="number" id="num">
+        </div>
+        <div>
+            <label for="gender">Gender</label>
+            <input type="radio" id="male" name="gender" >
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender">
+            <label for="female">Female</label>
+            <input type="radio" id="others" name="gender">
+            <label for="others">Others</label>
+        </div>
+        <div>
+            <label for="hob">Hobbies</label>
+            <input type="checkbox" id="hob" name="hob">playing
+            <input type="checkbox" id="hob" name="hob">singing
+            <input type="checkbox" id="hob" name="hob">Swimming
+        </div>
+        <div>
+            <label for="course">course</label>
+            <select name="course" id="course">
+            <option value="course" >B.Tech</option>
+            <option value="course">BCA</option>
+            <option value="course">MCA</option>
+            <option value="course">MBA</option>
+        </select>
+        </div>
+        <div>
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob">
+        </div>
+        <div>
+            <label for="dt">Date and Time</label>
+            <input type="datetime-local" id="dt">
+        </div>
+       <!-- <div>
+            <label for="week">Week</label>
+            <input type="week">
+        </div>
+        <div>
+        <label for="month">Month</label>
+        <input type="month">
+        </div>
+    -->
+        <div>
+            <label for="file">Upload file</label>
+            <input type="file" id = "file">
+        </div>
+        <div>
+            <label for="range">range</label>
+            <input type="range" id="range" maxlength="100" minlength="0">
+        </div>
+        <div>
+            <label for="url">Website Url</label>
+            <input type="url" id="url">
+        </div>
+        <div>
+            <label for="search">Search</label>
+            <input type="search" id="search">
+        </div>
+        <div>
+            <label for="com">Comment</label>
+            <textarea name="text" id="com"></textarea>
+        </div>            
+        <div>
+            <label for="submit">Submit or Reset</label>
+            <input type="submit">
+            <input type="reset">
+        </div>
+
+
+    </form>
+</body>
+</html>
