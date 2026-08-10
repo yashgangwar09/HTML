@@ -2,6 +2,7 @@
 1. 
 2. git config --global user.email "Your Email"
 3. git config --list
+>>then open the vs code
 
 # Github commands:-
 git init
