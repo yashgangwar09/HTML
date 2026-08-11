@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form1</title>
+</head>
+<body>
+    <form >
+        <h1>Invertis University</h1><hr>
+        <H3>Persinal Information</H3>
+        <div>
+            <label for="fname">First Name</label>
+            <input type="text"  name="fname" id="fname" required>
+        </div>
+        <div>
+            <label for="iname">Last Name</label>
+            <input type="text"  id="iname" name="iname"  required>
+        </div>
+        <div>
+            <label for="em">Email</label>
+            <input type="email" id="em" name="em"   required>
+        </div>
+        <div>
+            <label for="pass">Create Password</label>
+            <input type="password" id="pass" name="pass" maxlength="12" minlength="8" required>
+        </div>
+        <div>
+            <label for="pass">Confirm Password</label>
+            <input type="password" id="pass" name="pass" maxlength="12" minlength="8" required>
+        </div>
+        <div>
+            <label for="mob">Mobile Number</label>
+            <input type="tel" id="mob" name="mob" required>
+        </div>
+        <div>
+            <label for="dob" >Date of Birth</label>
+            <input type="date" id="dob" name="dob" required>
+        </div>
+        <div>
+            <label for="gender">Gender</label>
+            <input type="radio" id="male" name="gender" required>
+             <label for="male">Male</label>
+            <input type="radio" id="female" name="gender">
+            <label for="female">Female</label>
+            <input type="radio" id="others" name="gender">
+            <label for="others">Others</label>
+        </div>
+        <div>
+            <label for="bg">Blood Group</label>
+            <select name="bg" id="bg"  required>
+                <option value="bg">AB</option>
+                <option value="bg">A+</option>
+                <option value="bg">A-</option>
+                <option value="bg">B+</option>
+                <option value="bg">B-</option>
+                <option value="bg">O+</option>
+                <option value="bg">O-</option>
+            </select>
+        </div>
+        <hr>
+        <h3>Adress Details</h3>
+        <div>
+            <label for="add">Permanent Address </label>
+            <textarea  name="add" id="add" placeholder="Enter your complete address" rows="8" required></textarea>
+        </div>
+        <div>
+            <label for="city">City</label>
+            <input type="text" id="city" name="city" required>
+        </div>
+        <div>
+            <label for="state">State</label>
+            <input type="text" id="state" name="state" required>
+        </div>
+        <div>
+            <label for="coun">Country</label>
+            <input type="text" id="coun" name="coun" required>
+        </div>
+        <div>
+            <label for="pin">PIN CODE</label>
+            <input type="number" id="pin" maxlength="6" minlength="6" required>
+        </div>
+        <div>
+            <label for="ch">checkbox</label>
+            <input type="checkbox" >
+        </div>
+        
+    </form>
+</body>
+</html>
